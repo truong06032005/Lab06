@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pe Ve Te\\source\\repos\\Lab06\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B17A9E25-020D-45A9-9C0A-F2079113A34E}|Lab06\\Lab06.csproj|c:\\users\\pe ve te\\source\\repos\\lab06\\lab06\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B17A9E25-020D-45A9-9C0A-F2079113A34E}|Lab06\\Lab06.csproj|solutionrelative:lab06\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B17A9E25-020D-45A9-9C0A-F2079113A34E}|Lab06\\Lab06.csproj|c:\\users\\pe ve te\\source\\repos\\lab06\\lab06\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B17A9E25-020D-45A9-9C0A-F2079113A34E}|Lab06\\Lab06.csproj|solutionrelative:lab06\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B17A9E25-020D-45A9-9C0A-F2079113A34E}|Lab06\\Lab06.csproj|c:\\users\\pe ve te\\source\\repos\\lab06\\lab06\\views\\account\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B17A9E25-020D-45A9-9C0A-F2079113A34E}|Lab06\\Lab06.csproj|solutionrelative:lab06\\views\\account\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B17A9E25-020D-45A9-9C0A-F2079113A34E}|Lab06\\Lab06.csproj|c:\\users\\pe ve te\\source\\repos\\lab06\\lab06\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B17A9E25-020D-45A9-9C0A-F2079113A34E}|Lab06\\Lab06.csproj|solutionrelative:lab06\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pe Ve Te\\source\\repos\\Lab06\\Lab06\\Views\\Account\\Index.cshtml",
+              "RelativeDocumentMoniker": "Lab06\\Views\\Account\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Pe Ve Te\\source\\repos\\Lab06\\Lab06\\Views\\Account\\Index.cshtml",
+              "RelativeToolTip": "Lab06\\Views\\Account\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T01:44:07.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pe Ve Te\\source\\repos\\Lab06\\Lab06\\Views\\Account\\Create.cshtml",
+              "RelativeDocumentMoniker": "Lab06\\Views\\Account\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Pe Ve Te\\source\\repos\\Lab06\\Lab06\\Views\\Account\\Create.cshtml",
+              "RelativeToolTip": "Lab06\\Views\\Account\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-02T01:22:22.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Pe Ve Te\\source\\repos\\Lab06\\Lab06\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Lab06\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Pe Ve Te\\source\\repos\\Lab06\\Lab06\\Controllers\\AccountController.cs*",
+              "RelativeToolTip": "Lab06\\Controllers\\AccountController.cs*",
+              "ViewState": "AgIAACcAAAAAAAAAAADgvzYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:21:43.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\Pe Ve Te\\source\\repos\\Lab06\\Lab06\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "Lab06\\Models\\Account.cs",
+              "ToolTip": "C:\\Users\\Pe Ve Te\\source\\repos\\Lab06\\Lab06\\Models\\Account.cs",
+              "RelativeToolTip": "Lab06\\Models\\Account.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:21:01.502Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
